@@ -1,4 +1,4 @@
--- AquaTrack database schema
+-- Aquasense database schema
 -- Run this script in Supabase SQL Editor.
 -- This starter schema is for the admin monitoring prototype.
 -- Do not store raw face images or biometric templates in these tables.
