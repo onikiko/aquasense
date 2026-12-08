@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AquaTrack | User Management</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script defer src="js/config.js"></script><script defer src="js/users.js"></script></head>
+<body><div class="app-shell">
+<aside class="sidebar"><a class="brand" href="index.html"><span class="brand-mark">A</span><span><strong>AquaTrack</strong><small>ADMIN PANEL</small></span></a>
+<div class="nav-label">MENU</div><nav class="nav">
+<a class="nav-link" href="index.html"><span class="nav-icon">▦</span>Dashboard</a>
+<a class="nav-link active" href="users.html"><span class="nav-icon">♙</span>User Management</a>
+<a class="nav-link" href="transactions.html"><span class="nav-icon">↔</span>Transaction History</a>
+<a class="nav-link" href="monitoring.html"><span class="nav-icon">◉</span>Dispenser Monitoring</a></nav>
+<div class="sidebar-bottom"><div class="admin-avatar">AD</div><div><strong>Administrator</strong><small>System Admin</small></div></div></aside>
+<main class="main-content"><header class="topbar"><div><p class="eyebrow">MANAGEMENT</p><h1>User Management</h1><p class="subheading">View student profiles and face registration status.</p></div><div class="topbar-right"><span class="live-dot"></span><span class="top-status">Monitoring system</span><div class="top-avatar">AD</div></div></header>
+<section class="stats-grid compact-stats">
+<article class="stat-card"><div class="stat-top"><span>Total Users</span><span class="stat-icon blue">♙</span></div><div class="stat-value" id="user-count">--</div><div class="stat-foot">Registered students</div></article>
+<article class="stat-card"><div class="stat-top"><span>Face Registered</span><span class="stat-icon green">✓</span></div><div class="stat-value" id="registered-count">--</div><div class="stat-foot">Profiles registered</div></article>
+<article class="stat-card"><div class="stat-top"><span>Pending Registration</span><span class="stat-icon orange">!</span></div><div class="stat-value" id="pending-count">--</div><div class="stat-foot">Profiles not completed</div></article>
+</section>
+<section class="panel table-panel"><div class="panel-heading"><div><h2>Student List</h2><p>Student information and daily water quota</p></div><input id="user-search" class="search-input" type="search" placeholder="Search name or student ID"></div>
+<div class="table-wrap"><table><thead><tr><th>STUDENT</th><th>STUDENT ID</th><th>FACE REGISTRATION</th><th>DAILY USAGE</th><th>REMAINING QUOTA</th></tr></thead><tbody id="users-table"><tr><td colspan="5" class="empty-state">Loading users...</td></tr></tbody></table></div></section>
+<footer class="footer">AquaTrack Admin Panel <span>•</span> Smart Water Monitoring System</footer></main></div></body></html>

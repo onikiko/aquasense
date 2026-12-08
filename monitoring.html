@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AquaTrack | Dispenser Monitoring</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script defer src="js/config.js"></script><script defer src="js/monitoring.js"></script></head>
+<body><div class="app-shell">
+<aside class="sidebar"><a class="brand" href="index.html"><span class="brand-mark">A</span><span><strong>AquaTrack</strong><small>ADMIN PANEL</small></span></a>
+<div class="nav-label">MENU</div><nav class="nav">
+<a class="nav-link" href="index.html"><span class="nav-icon">▦</span>Dashboard</a>
+<a class="nav-link" href="users.html"><span class="nav-icon">♙</span>User Management</a>
+<a class="nav-link" href="transactions.html"><span class="nav-icon">↔</span>Transaction History</a>
+<a class="nav-link active" href="monitoring.html"><span class="nav-icon">◉</span>Dispenser Monitoring</a></nav>
+<div class="sidebar-bottom"><div class="admin-avatar">AD</div><div><strong>Administrator</strong><small>System Admin</small></div></div></aside>
+<main class="main-content"><header class="topbar"><div><p class="eyebrow">DEVICE</p><h1>Dispenser Monitoring</h1><p class="subheading">Check dispenser availability and water level.</p></div><div class="topbar-right"><span class="live-dot"></span><span class="top-status">Monitoring system</span><div class="top-avatar">AD</div></div></header>
+<section class="panel monitoring-panel"><div class="panel-heading"><div><h2>Dispenser Information</h2><p>Latest reported device condition</p></div><span class="pill" id="device-status-pill">Waiting for data</span></div>
+<div class="monitoring-main"><div class="tank-visual large-tank"><div class="tank-fill" id="monitor-tank-fill"></div><span id="monitor-tank-percent">--</span></div><div class="monitoring-details">
+<div class="detail-row"><span>Dispenser name</span><strong id="device-name">--</strong></div>
+<div class="detail-row"><span>Location</span><strong id="device-location">--</strong></div>
+<div class="detail-row"><span>Operating status</span><strong id="device-status">--</strong></div>
+<div class="detail-row"><span>Water level</span><strong id="device-volume">--</strong></div>
+<div class="detail-row"><span>Last updated</span><strong id="device-updated">--</strong></div>
+</div></div>
+<div class="panel-divider"></div><div class="notice-box"><strong>Monitoring information</strong><p>This page displays the latest information received from the dispenser. Actual live monitoring requires the physical dispenser or its controller to send sensor data to the database.</p></div>
+</section>
+<footer class="footer">AquaTrack Admin Panel <span>•</span> Smart Water Monitoring System</footer></main></div></body></html>
