@@ -1,7 +1,7 @@
 // Replace these values with your Supabase project URL and anon/public key.
 // Never put your Supabase service_role key in frontend code.
-const SUPABASE_URL = "YOUR_SUPABASE_PROJECT_URL";
-const SUPABASE_ANON_KEY = "YOUR_SUPABASE_ANON_KEY";
+const SUPABASE_URL = "https://pbuobsbgqcacmqxtbugl.supabase.co/rest/v1/";
+const SUPABASE_ANON_KEY = "sb_publishable_vo5Znl-fXK6Hi7eAaXk45Q_cUVIBBY4";
 
 window.aquaSupabase = null;
 if (window.supabase && SUPABASE_URL.startsWith("https://") && !SUPABASE_ANON_KEY.startsWith("YOUR_")) {
